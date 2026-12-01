@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team Task Board</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Team Task Board</h1>
+    <input id="search-input" type="text" placeholder="Filter tasks..." />
+  </header>
+
+  <main class="container">
+    <form id="task-form" class="task-form">
+      <input id="title-input" type="text" placeholder="Task title" />
+      <input id="assignee-input" type="text" placeholder="Assignee" />
+      <select id="priority-select">
+        <option value="Low">Low</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="High">High</option>
+      </select>
+      <button type="submit">Add Task</button>
+    </form>
+
+    <section id="board" class="board"></section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,10 @@
+{
+  "name": "team-board-vague",
+  "version": "1.0.0",
+  "description": "Team task board generated from a vague prompt",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
+
